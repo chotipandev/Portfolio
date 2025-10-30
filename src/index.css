@@ -1,0 +1,92 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poiret+One&display=swap');
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: #0B1D33;
+  font-family: "Inter", sans-serif;
+  color: aliceblue;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 50px;
+}
+
+.header h1 {
+  margin-right: auto;
+  font-size: 50px;
+  cursor: default;
+}
+
+.header nav li {
+  font-weight: bold;
+  display: inline-block;
+  padding: 0px 20px;
+  cursor: pointer;
+  transition: all 0.3 ease 0s;
+  text-decoration: none;
+}
+
+.header nav {
+  margin-right: 20px;
+}
+
+.header nav li:hover{
+  color: aqua;
+  transition: all 0.3 ease 0s;
+}
+
+button {
+  border-radius: 8px;
+  border: solid 2px #A0C7F2;             
+  background: none;
+  font-size: 20px;
+  font-weight: bold;                  
+  cursor: pointer;          
+  padding: 10px 12px;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+button:hover {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  transition: all 0.3 ease 0s;
+}
+
+.doc {
+  justify-content: center;
+  align-items: center;
+  display: block;
+  margin: 180px;
+  padding-left: 180px;
+  cursor: default;
+}
+
+.doc h3 {
+  font-family: "Poiret One", sans-serif;
+  color: #2d6fc0;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+.doc h1 {
+  font-size: 90px;
+}
+
+.doc #a1 {
+  color: #7c8692;
+  margin-bottom: 22px;
+  font-size: 70px;
+}
+
+.doc p {
+  max-width: 1000px;
+  max-height: 100px;
+  overflow: hidden;
+}
